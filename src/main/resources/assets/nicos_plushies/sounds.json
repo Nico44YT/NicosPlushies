@@ -1,0 +1,100 @@
+{
+  "block.nico_plush": {
+    "sounds": [
+      "nicos_plushies:block/nico_plush"
+    ]
+  },
+  "block.1nkcrow_plush": {
+    "sounds": [
+      "nicos_plushies:block/1nkcrow_plush"
+    ]
+  },
+  "block.raz_plush": {
+    "sounds": [
+      "nicos_plushies:block/raz_plush"
+    ]
+  },
+  "block.nightmare_plush": {
+    "sounds": [
+      "nicos_plushies:block/nightmare_plush"
+    ]
+  },
+  "block.lost_plush": {
+    "sounds": [
+      "nicos_plushies:block/lost_plush_0",
+      "nicos_plushies:block/lost_plush_1"
+    ]
+  },
+  "block.hypernova_plush": {
+    "sounds": [
+      "nicos_plushies:block/hypernova_plush"
+    ]
+  },
+  "block.mokus_plush": {
+    "sounds": [
+      "nicos_plushies:block/mokus_plush"
+    ]
+  },
+  "block.bob_soul_plush": {
+    "sounds": [
+      "nicos_plushies:block/bob_soul_plush"
+    ]
+  },
+  "block.sonny_plush": {
+    "sounds": [
+      "nicos_plushies:block/sonny_plush"
+    ]
+  },
+  "block.c_ar_plush": {
+    "sounds": [
+      "nicos_plushies:block/c_ar_plush"
+    ]
+  },
+  "block.mackrel_plush": {
+    "sounds": [
+      "nicos_plushies:block/mackrel_plush"
+    ]
+  },
+  "block.beesul_plush": {
+    "sounds": [
+      "nicos_plushies:block/beesul_plush"
+    ]
+  },
+  "block.fallenwing_plush": {
+    "sounds": [
+      "nicos_plushies:block/fallenwing_plush"
+    ]
+  },
+  "block.lazy_raccoon_plush": {
+    "sounds": [
+      "nicos_plushies:block/lazy_raccoon_plush"
+    ]
+  },
+  "block.crabbiernote_plush": {
+    "sounds": [
+      "nicos_plushies:block/crabbiernote_plush"
+    ]
+  },
+  "block.benton_plush": {
+    "sounds": [
+      "nicos_plushies:block/benton_plush"
+    ]
+  },
+  "block.eya_plush": {
+    "sounds": [
+      "nicos_plushies:block/eya_plush"
+    ]
+  },
+  "block.jk_plush": {
+    "sounds": [
+      "nicos_plushies:block/jk_plush_0",
+      "nicos_plushies:block/jk_plush_1",
+      "nicos_plushies:block/jk_plush_2"
+    ]
+  },
+  "block.zweiwil_plush": {
+    "sounds": [
+      "nicos_plushies:block/zweiwil_plush"
+    ]
+  }
+}

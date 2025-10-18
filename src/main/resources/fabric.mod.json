@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "nicosplushies",
+  "version": "${version}",
+  "name": "Nicos Plushies",
+  "description": "A plushie mod",
+  "authors": [
+    "Nico_44"
+  ],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/nicos_plushies/icon.png",
+  "environment": "*",
+  "accessWidener": "nicos_plushies.accesswidener",
+  "entrypoints": {
+    "client": [
+      "nazario.nicosplushies.client.NicosPlushiesClient"
+    ],
+    "main": [
+      "nazario.nicosplushies.NicosPlushiesMain"
+    ],
+    "liby_asset_loader": [
+      "nazario.nicosplushies.client.NicosPlushiesClient"
+    ],
+    "cardinal-components": [
+      "nazario.nicosplushies.NicosPlushiesMain"
+    ]
+  },
+  "mixins": [
+    "nicosplushies.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}",
+    "liby_main": ">=${liby_version}-${minecraft_version}",
+    "trinkets": "*"
+  },
+  "suggests": {
+    "trinkets": "${trinkets_version}"
+  },
+  "custom": {
+    "cardinal-components": [
+      "nicos_plushies:plush_data"
+    ]
+  }
+}
