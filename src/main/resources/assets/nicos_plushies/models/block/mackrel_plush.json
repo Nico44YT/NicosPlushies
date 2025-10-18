@@ -3,8 +3,7 @@
 	"credit": "mackrel",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "nicos_plushies:block/mackrel_plush",
-		"particle": "#0"
+		"0": "nicos_plushies:block/mackrel_plush"
 	},
 	"elements": [
 		{

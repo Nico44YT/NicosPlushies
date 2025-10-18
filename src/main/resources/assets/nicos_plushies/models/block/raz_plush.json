@@ -4,8 +4,7 @@
 	"texture_size": [64, 64],
 	"textures": {
 		"0": "nicos_plushies:block/raz_plush",
-		"1": "nicos_plushies:block/raz_fish",
-		"particle": "nicos_plushies:block/raz_plush"
+		"1": "nicos_plushies:block/raz_fish"
 	},
 	"elements": [
 		{

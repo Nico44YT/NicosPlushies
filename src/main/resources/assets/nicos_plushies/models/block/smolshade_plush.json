@@ -3,8 +3,7 @@
 	"credit": "Nico_44",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "nicos_plushies:block/smolshade_plush",
-		"particle": "nicos_plushies:block/smolshade_plush"
+		"0": "nicos_plushies:block/smolshade_plush"
 	},
 	"elements": [
 		{

@@ -1,4 +1,7 @@
 {
+  "textures": {
+    "particle": "#0"
+  },
   "parent": "minecraft:block/block",
   "display": {
     "thirdperson_righthand": {

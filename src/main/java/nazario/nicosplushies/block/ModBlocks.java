@@ -1,5 +1,6 @@
 package nazario.nicosplushies.block;
 
+import io.wispforest.accessories.api.AccessoriesAPI;
 import nazario.liby.api.recipe.LibyIngredient;
 import nazario.liby.api.recipe.types.LibyStoneCuttingRecipe;
 import nazario.liby.api.registry.auto.LibyAutoRegisterMethod;
@@ -7,6 +8,7 @@ import nazario.liby.api.registry.helper.*;
 import nazario.nicosplushies.NicosPlushiesMain;
 import nazario.nicosplushies.block.custom.PlushBlock;
 import nazario.nicosplushies.block.custom.PlushBlockEntity;
+import nazario.nicosplushies.block.custom.PlushBlockItem;
 import nazario.nicosplushies.sound.ModSounds;
 import nazario.nicosplushies.util.SoundInstance;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
@@ -84,7 +86,9 @@ public class ModBlocks {
     );
 
     private static PlushBlock registerPlush(String name, SoundInstance... sounds) {
-        return REGISTRY.registerBlock(name, new PlushBlock(FabricBlockSettings.copy(Blocks.WHITE_WOOL), sounds), new Item.Settings());
+        PlushBlock plushBlock = REGISTRY.registerBlock(name, new PlushBlock(FabricBlockSettings.copy(Blocks.WHITE_WOOL), sounds), PlushBlockItem::new);
+        if(plushBlock.asItem() instanceof PlushBlockItem item) AccessoriesAPI.registerAccessory(item, item);
+        return plushBlock;
     }
 
     @LibyAutoRegisterMethod
@@ -104,8 +108,6 @@ public class ModBlocks {
                             .setResult(block)
                     .build());
         });
-
-
 
         Entities.register();
     }

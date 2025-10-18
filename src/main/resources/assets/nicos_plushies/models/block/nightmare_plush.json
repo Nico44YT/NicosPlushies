@@ -4,8 +4,7 @@
 	"texture_size": [64, 64],
 	"textures": {
 		"0": "nicos_plushies:block/nightmare_plush",
-		"1": "nicos_plushies:block/nightmare_plush_bernd",
-		"particle": "#0"
+		"1": "nicos_plushies:block/nightmare_plush_bernd"
 	},
 	"elements": [
 		{

@@ -6,8 +6,7 @@
   "mixins": [
   ],
   "client": [
-    "client.ItemRendererMixin",
-    "compat.trinkets.client.HeadFeatureRendererMixin"
+    "client.ItemRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1

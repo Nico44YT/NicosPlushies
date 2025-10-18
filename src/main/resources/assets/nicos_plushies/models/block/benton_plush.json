@@ -3,8 +3,7 @@
 	"parent": "nicos_plushies:block/template/plush_template",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "nicos_plushies:block/benton_plush",
-		"particle": "nicos_plushies:block/benton_plush"
+		"0": "nicos_plushies:block/benton_plush"
 	},
 	"elements": [
 		{

@@ -3,8 +3,7 @@
 	"credit": "frostathegamedev",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "nicos_plushies:block/lost_plush",
-		"particle": "#0"
+		"0": "nicos_plushies:block/lost_plush"
 	},
 	"elements": [
 		{
