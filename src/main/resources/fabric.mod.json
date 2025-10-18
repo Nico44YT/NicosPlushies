@@ -19,9 +19,6 @@
     "main": [
       "nazario.nicosplushies.NicosPlushiesMain"
     ],
-    "liby_asset_loader": [
-      "nazario.nicosplushies.client.NicosPlushiesClient"
-    ],
     "cardinal-components": [
       "nazario.nicosplushies.NicosPlushiesMain"
     ]
